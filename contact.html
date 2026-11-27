@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking &amp; Contact | WanderVista Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">WanderVista <span>Travels</span></a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a><a href="destinations.html">Destinations &amp; Tours</a><a href="about.html">About Us</a><a class="active" href="contact.html">Booking &amp; Contact</a>
+        </nav>
+    </header>
+    <main class="page-main">
+        <section class="page-banner"><p class="eyebrow">We’d love to hear from you</p><h1>Let’s start planning</h1><p>Send us a booking inquiry and tell us what you need for your trip.</p></section>
+        <section class="content-panel form-panel">
+            <h2>Booking inquiry form</h2>
+            <p>Fields marked with * are required. This sample form demonstrates the page layout and does not send information to a server.</p>
+            <form action="#" method="get">
+                <div class="form-grid">
+                    <div class="form-field"><label for="fullname">Full name *</label><input type="text" id="fullname" name="fullname" autocomplete="name" required></div>
+                    <div class="form-field"><label for="email">Email address *</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+                    <div class="form-field"><label for="phone">Contact number *</label><input type="tel" id="phone" name="phone" autocomplete="tel" required></div>
+                    <div class="form-field"><label for="traveldate">Preferred travel date *</label><input type="date" id="traveldate" name="traveldate" required></div>
+                    <div class="form-field"><label for="adults">Number of adults *</label><input type="number" id="adults" name="adults" min="1" value="1" required></div>
+                    <div class="form-field"><label for="children">Number of children</label><input type="number" id="children" name="children" min="0" value="0"></div>
+                    <div class="form-field full-width"><label for="package">Selected package *</label><select id="package" name="package" required><option value="">Choose a package</option><option value="WV001">WV001 — Maldives Beach Getaway</option><option value="WV002">WV002 — Japan Cultural Tour</option><option value="WV003">WV003 — Switzerland Adventure Tour</option><option value="WV004">WV004 — Thailand Beach Holiday</option><option value="WV005">WV005 — Singapore City Tour</option></select></div>
+                </div>
+                <fieldset class="preference-box"><legend>Travel preferences</legend>
+                    <label class="check-option"><input type="checkbox" name="preferences" value="flight"> Flight booking required</label>
+                    <label class="check-option"><input type="checkbox" name="preferences" value="hotel"> Hotel / accommodation required</label>
+                    <label class="check-option"><input type="checkbox" name="preferences" value="insurance"> Travel insurance required</label>
+                    <label class="check-option"><input type="checkbox" name="preferences" value="transfers"> Airport transfers required</label>
+                </fieldset>
+                <div class="form-field inquiry-field"><label for="inquiry">Purpose of inquiry *</label><select id="inquiry" name="inquiry" required><option value="">Choose an inquiry type</option><option value="new-booking">New package booking</option><option value="modify-booking">Modify existing booking</option><option value="cancellation">Cancellation request</option><option value="general">General travel inquiry</option><option value="other">Other</option></select></div>
+                <div class="form-actions"><button class="button button-muted" type="reset">Reset form</button><button class="button" type="submit">Submit inquiry</button></div>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-grid"><div><a class="brand footer-brand" href="index.html">WanderVista <span>Travels</span></a><p>Thoughtful trips, memorable places and helpful travel planning.</p></div><div><h2>Contact</h2><p>Colombo, Sri Lanka (sample address)</p><p><a href="tel:+94112345678">+94 11 234 5678 (sample)</a></p><p><a href="mailto:hello@wandervista.example">hello@wandervista.example</a></p></div><div><h2>Quick links</h2><p><a href="destinations.html">Destinations &amp; tours</a></p><p><a href="about.html">About us</a></p><p><a href="contact.html">Booking inquiry</a></p></div><div><h2>Follow along</h2><p><a href="https://www.instagram.com/">Instagram</a></p><p><a href="https://www.facebook.com/">Facebook</a></p><p>Travel helpline: +94 77 123 4567 (sample)</p></div></div>
+        <p class="copyright">&copy; 2026 WanderVista Travels. Travel safely and make every moment count.</p>
+    </footer>
+</body>
+</html>
